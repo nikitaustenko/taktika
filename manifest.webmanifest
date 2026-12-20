@@ -1,0 +1,25 @@
+{
+  "name": "Зачёт по тактике — ВУЦ",
+  "short_name": "Тактика",
+  "description": "Подготовка к зачёту по тактической подготовке: 53 вопроса, слайды-первоисточники, блиц и билеты.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1e8",
+  "theme_color": "#2a673b",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
