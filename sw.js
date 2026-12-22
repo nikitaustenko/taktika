@@ -1,4 +1,4 @@
-const CACHE = "taktika-v5";
+const CACHE = "taktika-v6";
 const CORE = [
   "./",
   "./index.html",
